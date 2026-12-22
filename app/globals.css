@@ -1,0 +1,6 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply bg-mist text-ink;font-family:'Bricolage Grotesque',system-ui,sans-serif}
+h1{@apply text-3xl font-bold}h2{@apply text-xl font-semibold}
+.card{@apply rounded-2xl bg-white p-5}
+.btn{@apply rounded-lg bg-teal px-4 py-2 font-semibold text-white disabled:opacity-50}
+.in{@apply mt-1 w-full rounded-lg border border-slate-300 p-2}
